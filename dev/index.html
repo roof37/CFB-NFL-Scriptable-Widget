@@ -1,0 +1,23 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Widget test harness</title>
+<style>
+ body{background:#1b1d22;color:#ccc;font:13px -apple-system,sans-serif;margin:20px}
+ select,button{font:inherit;margin-right:8px}
+ .stage{display:flex;gap:40px;align-items:flex-start;margin:24px 0}
+ .zoom{zoom:3}
+ /* accessory rectangular, roughly 160x72pt */
+ .w{width:160px;height:72px;background:#000;border-radius:10px;overflow:hidden;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}
+ .row{display:flex;flex-direction:row;align-items:center;flex:0 0 auto}
+ .t{white-space:nowrap;line-height:1.2;flex:0 0 auto}
+ .sp{flex:1 1 0}
+ img{object-fit:contain;flex:0 0 auto}
+ .mono img{filter:brightness(0) invert(1)}
+ pre{white-space:pre-wrap;color:#9ab}
+</style>
+<select id="day"><option value="">Today</option><option value="0">Sunday</option><option value="1">Monday</option><option value="2">Tuesday</option><option value="3">Wednesday</option><option value="4">Thursday</option><option value="5">Friday</option><option value="6">Saturday</option></select>
+<select id="sc"><option value="real">Real ESPN data</option><option value="live">Fake: all live</option><option value="post">Fake: all final</option><option value="pre">Fake: all upcoming</option><option value="nflempty">NFL feed empty</option><option value="nolive">Nothing live</option><option value="none">No games anywhere</option><option value="offline">Network failure</option></select>
+<button id="roll">Re-roll</button><label><input type="checkbox" id="mono" checked> lock-screen tint</label>
+<div class="stage"><div id="small"></div><div id="big" class="zoom"></div></div>
+<pre id="log"></pre>
+<script src="harness.js"></script>
