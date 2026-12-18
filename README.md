@@ -3,13 +3,11 @@
 An iPhone lock screen widget ([Scriptable](https://scriptable.app)) that shows one random
 football game: the NFL plus Power 4 college football (ACC, Big Ten, Big 12, SEC).
 
-```
-[logo] 7 WAKE ............ 34
-[logo] 6 MIA ............. 31
-Charlotte · Final ....... ACC
-```
+| Upcoming bowl game | Live playoff game |
+|---|---|
+| ![Upcoming bowl game: CIN vs ALA, Tampa, Fri 2:30 PM, tagged Bowl](images/bowl-upcoming.png) | ![Live playoff game: BOIS vs TEX, 0-0, 12:34 in the 3rd, tagged CFP](images/cfp-live.png) |
 
-Each row is a team's logo, rank (if ranked), abbreviation and score. The footer is the city, the kickoff time or game status, and a tag.
+Each row is a team's logo, rank (if ranked), abbreviation and score. The footer is the city and kickoff time (or the live clock or "Final"), then a tag on the right. Scores appear once a game starts.
 
 ## Install
 
